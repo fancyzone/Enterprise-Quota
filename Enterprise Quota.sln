@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37216.2 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Enterprise Quota", "Enterprise Quota\Enterprise Quota.csproj", "{BB931C70-9AF2-4DC9-8115-89C88528EFE0}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{BB931C70-9AF2-4DC9-8115-89C88528EFE0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BB931C70-9AF2-4DC9-8115-89C88528EFE0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BB931C70-9AF2-4DC9-8115-89C88528EFE0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BB931C70-9AF2-4DC9-8115-89C88528EFE0}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {F31123B8-9A29-4FCC-9021-3EF3031D909E}
+	EndGlobalSection
+EndGlobal
